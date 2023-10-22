@@ -1,4 +1,4 @@
-## ### Nomenclatura
+## Nomenclatura
 1. Toda class client deverá ter em sua nomenclatura **Client** no final do nome. 
 2. Toda class constants deverá ter em sua nomenclatura **Constants** no final do nome.
 3. Toda class Factory deverá ter em sua nomenclatura **Factory** no final do nome.
@@ -28,7 +28,7 @@ Nas Factories cada criação de objeto deverá começar com a palavra **build** 
 * exemplo: **build**HealthCheck
 
 ***
-### Construtores
+## Construtores
 1. A class **BaseInicial** deverá ficar dentro do package client. Deverá ter um construtor do tipo protected e ser uma class do tipo abstract.
 
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
